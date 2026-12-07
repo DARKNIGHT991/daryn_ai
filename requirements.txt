@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+requests
+bcrypt
+duckduckgo_search
+groq
+python-dotenv
+psycopg2-binary
+PyPDF2
+python-multipart
+Pillow
+stripe
